@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PublishUrlHistory>G:\Software\HCI Custom Apps\Card Terminal 9\|G:\Software\HCI Custom Apps\Card Terminal 8\|G:\Software\HCI Custom Apps\Card Terminal 7\</PublishUrlHistory>
+    <InstallUrlHistory>\\hcifs01.hq.local\data\shared\Software\HCI Custom Apps\Card Terminal 9\|\\files.hq.local\data\shared\Software\HCI Custom Apps\Card Terminal 8\|\\files.hq.local\data\shared\HCI Custom Apps\Card Terminal 7\</InstallUrlHistory>
+    <SupportUrlHistory>
+    </SupportUrlHistory>
+    <UpdateUrlHistory>\\files.hq.local\data\shared\HCI Custom Apps\Card Terminal 7\</UpdateUrlHistory>
+    <BootstrapperUrlHistory>
+    </BootstrapperUrlHistory>
+    <FallbackCulture>en-US</FallbackCulture>
+    <VerifyUploadedFiles>true</VerifyUploadedFiles>
+    <ErrorReportUrlHistory />
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+  </PropertyGroup>
+</Project>
